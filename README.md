@@ -6,7 +6,8 @@ Build and evaluate machine learning models to predict house sale prices.
 ## Dataset
 House Prices: Advanced Regression Techniques Dataset from Kaggle.
 
-## Tools Used
+## Tools and Libraries Used
+
 - Python
 - Pandas
 - NumPy
